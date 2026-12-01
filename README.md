@@ -71,7 +71,6 @@ const operator = {
 
 <img src="https://streak-stats.demolab.com?user=Yrbre&background=09090b&border=27272a&stroke=27272a&ring=5ec8d8&fire=5ec8d8&currStreakNum=e4e4e7&sideNums=e4e4e7&currStreakLabel=5ec8d8&sideLabels=a1a1aa&dates=71717a" alt="Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yrbre&bg_color=09090b&color=a1a1aa&line=5ec8d8&point=e4e4e7&area=true&area_color=5ec8d8&hide_border=true&title_color=d4d4d8" width="100%" alt="Activity graph" />
 
 ---
 
